@@ -15,9 +15,9 @@ Personal portfolio website of **Omar Salah**, Front-End Developer (React / JavaS
 
 | Project | Type | Live page | Code |
 |---|---|---|---|
-| حور الشام | Landing page · HTML / CSS / JS | https://workbuddy.cc/p/BIP6uLO40o363AcEMFHrmm | [hawr-alsham](https://github.com/omarsalah5197-alt/hawr-alsham) |
-| Banking Management System | Web app · Flask + MySQL | https://workbuddy.cc/p/RR2uADRSvvs66uttwB4D4s | [Banking-Management-System](https://github.com/omarsalah5197-alt/Banking-Management-System) |
-| Smart AI Library | Web app · Flask + SQLite | https://workbuddy.cc/p/iVjqk00WKt64ESoSaya9cY | [Smart-AI-Library](https://github.com/omarsalah5197-alt/Smart-AI-Library) |
+| حور الشام | Landing page · HTML / CSS / JS | https://omarsalah5197-alt.github.io/hawr-alsham/ | [hawr-alsham](https://github.com/omarsalah5197-alt/hawr-alsham) |
+| Banking Management System | Web app · Flask + MySQL | https://omarsalah5197-alt.github.io/Banking-Management-System/ | [Banking-Management-System](https://github.com/omarsalah5197-alt/Banking-Management-System) |
+| Smart AI Library | Web app · Flask + SQLite | https://omarsalah5197-alt.github.io/Smart-AI-Library/ | [Smart-AI-Library](https://github.com/omarsalah5197-alt/Smart-AI-Library) |
 
 ## Projects section
 

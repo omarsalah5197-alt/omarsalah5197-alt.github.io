@@ -18,6 +18,7 @@ Personal portfolio website of **Omar Salah**, Front-End Developer (React / JavaS
 | حور الشام | Landing page · HTML / CSS / JS | https://omarsalah5197-alt.github.io/hawr-alsham/ | [hawr-alsham](https://github.com/omarsalah5197-alt/hawr-alsham) |
 | Banking Management System | Web app · Flask + MySQL | https://omarsalah5197-alt.github.io/Banking-Management-System/ | [Banking-Management-System](https://github.com/omarsalah5197-alt/Banking-Management-System) |
 | Smart AI Library | Web app · Flask + SQLite | https://omarsalah5197-alt.github.io/Smart-AI-Library/ | [Smart-AI-Library](https://github.com/omarsalah5197-alt/Smart-AI-Library) |
+| زار | Landing page · Next.js / Tailwind | https://omarsalah5197-alt.github.io/zar-stain-remover-website/ | [zar-stain-remover](https://github.com/omarsalah5197-alt/zar-stain-remover) |
 
 ## Projects section
 
